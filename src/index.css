@@ -1,5 +1,31 @@
 @import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
 
 body {
   margin: 0;
+}
+
+/* React Flow dark theme overrides */
+.react-flow__controls button {
+  background-color: #1e293b;
+  border-color: #334155;
+  fill: #e2e8f0;
+}
+
+.react-flow__controls button:hover {
+  background-color: #334155;
+}
+
+.react-flow__selection {
+  background-color: rgba(59, 130, 246, 0.1);
+  border-color: #3b82f6;
+}
+
+.react-flow__minimap {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+}
+
+.react-flow__attribution {
+  display: none;
 }

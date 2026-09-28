@@ -1,16 +1,23 @@
-# React + Vite
+# roadmap-builder
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small visual roadmap editor I needed at some point. Add cards, link them with
+arrows, lay them out, export the result.
 
-Currently, two official plugins are available:
+- Cards with a title, a description and one of eight colors
+- Arrows between cards, each one deletable
+- Free placement, or automatic layout left to right or top to bottom (dagre)
+- Export to plain text, Markdown or JSON; import a JSON export back
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+Nothing is saved in the browser: export to JSON to keep a roadmap.
+The interface is in French.
 
-## React Compiler
+## Run
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the ESLint configuration
+## Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+React 19, Vite, [React Flow](https://reactflow.dev) (`@xyflow/react`), dagre, Tailwind CSS 4.
